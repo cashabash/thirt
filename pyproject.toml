@@ -5,7 +5,9 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "thirt"
 version = "0.1.0"
-description = "Короткий опис бібліотеки"
-readme = "README.md"
+description = "Бібліотека та утиліта Thirt"
 requires-python = ">=3.10"
 dependencies = []
+
+[tool.setuptools]
+py-modules = ["Thirt"]
