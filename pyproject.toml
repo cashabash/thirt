@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "thirt"
+version = "0.1.0"
+description = "Короткий опис бібліотеки"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
