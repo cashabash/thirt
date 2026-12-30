@@ -10,4 +10,4 @@ requires-python = ">=3.10"
 dependencies = []
 
 [tool.setuptools]
-py-modules = ["Third"]
+py-modules = ["thirt"]
